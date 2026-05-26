@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kehan Shen — Financial Engineering · Quantitative Finance | 沈可涵个人主页">
+  <title>Kehan Shen — Quantitative Finance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ====== Navbar ====== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">Kehan <span>Shen</span></a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#about" data-section="about" data-i18n="nav_about">关于</a>
+        <a href="#education" data-section="education" data-i18n="nav_education">教育</a>
+        <a href="#experience" data-section="experience" data-i18n="nav_experience">实习</a>
+        <a href="#competitions" data-section="competitions" data-i18n="nav_competitions">比赛</a>
+        <a href="#research" data-section="research" data-i18n="nav_research">科研</a>
+        <a href="#campus" data-section="campus" data-i18n="nav_campus">校园</a>
+        <a href="#skills" data-section="skills" data-i18n="nav_skills">技能</a>
+        <button class="lang-toggle" id="langToggle" aria-label="Switch language">EN</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ====== Hero ====== -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1 class="hero-name" data-i18n="hero_name">沈可涵</h1>
+      <p class="hero-subtitle" data-i18n="hero_subtitle">金融工程 · 量化金融</p>
+      <p class="hero-school" data-i18n="hero_school">香港中文大学（深圳）</p>
+      <div class="hero-contact">
+        <a href="mailto:kehanshen183@gmail.com" title="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <path d="M2 7l10 7 10-7" />
+          </svg>
+          Email
+        </a>
+        <a href="https://www.linkedin.com/in/kehanshen" target="_blank" rel="noopener" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="2" width="20" height="20" rx="4" />
+            <line x1="8" y1="10" x2="8" y2="18" />
+            <line x1="8" y1="6" x2="8.01" y2="6" />
+            <path d="M12 18v-5a2 2 0 014 0v5" />
+            <line x1="12" y1="13" x2="12" y2="10" />
+          </svg>
+          LinkedIn
+        </a>
+        <a href="tel:15968127871" title="Phone">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="5" y="2" width="14" height="20" rx="3" />
+            <line x1="12" y1="18" x2="12.01" y2="18" />
+          </svg>
+          <span data-i18n="hero_contact">联系方式</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 10l5 5 5-5" />
+      </svg>
+    </div>
+  </section>
+
+  <!-- ====== About ====== -->
+  <section class="section about-section" data-section-id="about">
+    <div class="container">
+      <h2 class="section-title fade-in" data-i18n="about_title">关于我</h2>
+      <div class="about-content fade-in">
+        <p data-i18n="about_text1">香港中文大学（深圳）金融工程（量化方向）本科生，专注于量化金融、因子投资与机器学习交叉领域。具备扎实的数理统计基础与丰富的量化研究实战经验，致力于将数据驱动方法应用于金融市场分析。</p>
+        <p data-i18n="about_text2">曾在多家券商金工组、私募基金及会计师事务所实习，参与高频因子构建、择时策略研发、事件驱动策略回测等项目；多次在数学建模与商业案例竞赛中获奖。</p>
+        <div class="about-tags" id="aboutTags">
+          <span class="about-tag">量化研究</span>
+          <span class="about-tag">因子投资</span>
+          <span class="about-tag">机器学习</span>
+          <span class="about-tag">高频数据</span>
+          <span class="about-tag">资产定价</span>
+          <span class="about-tag">数据科学</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Education ====== -->
+  <section class="section education-section" data-section-id="education">
+    <div class="container">
+      <h2 class="section-title fade-in" data-i18n="education_title">教育经历</h2>
+      <div class="timeline">
+
+        <!-- CUHK(SZ) -->
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot active"></div>
+          <div class="timeline-card">
+            <h3 class="timeline-school" data-i18n="edu_cuhksz_school">香港中文大学（深圳）</h3>
+            <p class="timeline-degree" data-i18n="edu_cuhksz_degree">金融工程 - 量化方向 本科</p>
+            <p class="timeline-date">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+              <span data-i18n="edu_cuhksz_date">2023 年 9 月 — 至今</span>
+            </p>
+            <p class="timeline-courses-label" data-i18n="edu_cuhksz_courses_label">核心课程</p>
+            <div class="timeline-courses" id="cuhkszCourses"></div>
+          </div>
+        </div>
+
+        <!-- UC Berkeley -->
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <h3 class="timeline-school" data-i18n="edu_berkeley_school">加利福尼亚大学伯克利分校</h3>
+            <p class="timeline-degree" data-i18n="edu_berkeley_degree">哈斯商学院（HASS）暑期交流</p>
+            <p class="timeline-date">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+              <span data-i18n="edu_berkeley_date">2025 年 6 月 — 2025 年 8 月</span>
+            </p>
+            <p class="timeline-courses-label" data-i18n="edu_berkeley_courses_label">课程成绩</p>
+            <div class="timeline-courses" id="berkeleyCourses"></div>
+          </div>
+        </div>
+
+        <!-- High School -->
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <h3 class="timeline-school" data-i18n="edu_highschool_school">杭州市学军中学（紫金港校区）</h3>
+            <p class="timeline-degree" data-i18n="edu_highschool_degree">高中</p>
+            <p class="timeline-date">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+              <span data-i18n="edu_highschool_date">2020 年 9 月 — 2023 年 6 月</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Experience ====== -->
+  <section class="section experience-section" data-section-id="experience">
+    <div class="container">
+      <h2 class="section-title fade-in" data-i18n="experience_title">实习经历</h2>
+      <div class="exp-list">
+
+        <!-- Exp 1: Capstone -->
+        <div class="exp-card featured fade-in" id="expCard1">
+          <span class="exp-award" data-i18n="exp_1_award">1/45 Outstanding Award</span>
+          <div class="exp-header">
+            <h3 class="exp-title" data-i18n="exp_1_title">港股增强型股东回报因子研究 — 考虑净回购的股息率+因子</h3>
+            <p class="exp-company" data-i18n="exp_1_company">中欧瑞博 × 香港中文大学（深圳）数据科学学院</p>
+            <div class="exp-meta">
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span data-i18n="exp_1_date">2026 年 1 月 — 2026 年 5 月</span>
+              </span>
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                <span data-i18n="exp_1_role">量化研究（Capstone 项目 · 团队 3 人）</span>
+              </span>
+            </div>
+          </div>
+          <div class="exp-details open">
+            <ul>
+              <li>独立负责日频回购因子与事件驱动策略全部模块；覆盖 HSCI 成分股约 1,044 只股票、3,383 个交易日、157 万条日频观测。</li>
+              <li>构建滚动累积回购金额、回购收益率、每股回购金额等基础因子，使用日频横截面 Spearman 秩相关进行 IC 检验；一年期滚动回购金额 IC 均值 0.0103。</li>
+              <li>设计多类增强因子（截面变换、增量/加速度、事件交互、残差化、OOS 时间切分）；回购金额与公告事件交互后 IC 提升至 0.022–0.023（t &gt; 2.5）。</li>
+              <li>搭建事件驱动策略回测框架，覆盖多持有期；1 天持有期组合年化 20.62%，夏普 0.80，信息比率 0.68。</li>
+              <li>使用 CAPM 与两/三因子模型结合 Newey-West HAC 标准误进行 Alpha 归因；5 天持有期策略年化 Alpha 约 4.2%–4.6%。</li>
+            </ul>
+          </div>
+          <button class="exp-toggle open">
+            <span data-i18n="collapse">收起</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+        </div>
+
+        <!-- Exp 2: Anxian -->
+        <div class="exp-card fade-in" id="expCard2">
+          <div class="exp-header">
+            <h3 class="exp-title" data-i18n="exp_2_title">量化研究员实习生</h3>
+            <p class="exp-company" data-i18n="exp_2_company">北京安贤私募基金管理有限公司</p>
+            <div class="exp-meta">
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span data-i18n="exp_2_date">2025 年 12 月 — 2026 年 2 月</span>
+              </span>
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                <span data-i18n="exp_2_role">量化研究员实习生</span>
+              </span>
+            </div>
+          </div>
+          <div class="exp-details">
+            <ul>
+              <li>基于 A 股 Level-2 高频数据（逐笔委托、逐笔成交、Snapshot）开展微观结构因子研究，利用上午盘订单流信息预测 11:30 至次日的横截面超额收益。</li>
+              <li>构建多类订单流事件驱动因子（Cancel Impact、Cancel Spread 及订单簿价差因子），通过识别金额 Top20% 大额撤单事件刻画价格冲击路径。</li>
+              <li>核心单因子 IC 达 0.043+（t-stat ≈ 17），系列因子 IC 达 0.02+（t-stat &gt; 10）。</li>
+              <li>设计事件级→日度因子聚合框架，系统分析异常值来源，重新设计中间价对齐逻辑，显著提升因子稳定性与回测表现。</li>
+            </ul>
+          </div>
+          <button class="exp-toggle">
+            <span data-i18n="expand">展开详情</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+        </div>
+
+        <!-- Exp 3: Guolian Minsheng -->
+        <div class="exp-card fade-in" id="expCard3">
+          <div class="exp-header">
+            <h3 class="exp-title" data-i18n="exp_3_title">量化研究员助理</h3>
+            <p class="exp-company" data-i18n="exp_3_company">国联 & 民生证券金工组</p>
+            <div class="exp-meta">
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span data-i18n="exp_3_date">2025 年 4 月 — 2025 年 6 月</span>
+              </span>
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                <span data-i18n="exp_3_role">量化研究员助理</span>
+              </span>
+            </div>
+          </div>
+          <div class="exp-details">
+            <ul>
+              <li>构建并评估多个量价择时策略版本（ver0–ver16），涵盖统计反转、价量共振、订单流失衡等经典结构，引入动态门限与冷却机制控制交易频率。</li>
+              <li>设计微观结构特征（ofi、taker_ratio、price_pos_in_bar 等），采用 future VWAP 作为收益基准，构建净值曲线并进行 IS/OOS 分离测试。</li>
+              <li>引入机器学习模型（LightGBM、LSTM）进行信号预测与择时判断，结合置信度过滤与 class weight 调控提升预测分布泛化能力。</li>
+              <li>构建解释性驱动的特征筛选框架（GRU + Saliency Map + TSR + Permutation Importance），特征数由 68 缩减至 52，Test MSE 降至 0.1279，IC 提升 0.0102。</li>
+            </ul>
+          </div>
+          <button class="exp-toggle">
+            <span data-i18n="expand">展开详情</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+        </div>
+
+        <!-- Exp 4: Guotai Haitong -->
+        <div class="exp-card fade-in" id="expCard4">
+          <div class="exp-header">
+            <h3 class="exp-title" data-i18n="exp_4_title">量化研究实习生</h3>
+            <p class="exp-company" data-i18n="exp_4_company">国泰海通金工组（远程）</p>
+            <div class="exp-meta">
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span data-i18n="exp_4_date">2024 年 4 月 — 2025 年 6 月</span>
+              </span>
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                <span data-i18n="exp_4_role">量化研究实习生</span>
+              </span>
+            </div>
+          </div>
+          <div class="exp-details">
+            <ul>
+              <li>构建并迭代多版本因子模型体系（VER1–VER22），涵盖 MLP、LightGBM、LSTM、BiLSTM、Attention 等架构，以 MSE 与 Rank IC 双指标评估。</li>
+              <li>自定义排序优化损失函数（RankNet / Tanh Rank IC / Sampled Pairwise Loss），使用基础 MLP 模型实现 IC 由 0.062 提升至 0.088。</li>
+              <li>构建高鲁棒性训练框架：Dropout、Batch Normalization、LeakyReLU、Cosine Annealing、Early Stopping 等，增强小样本场景泛化能力。</li>
+              <li>开发金融特定数据处理流程：横截面标准化、滞后特征构造、按日期分组缺失值填补、信息量+方差联合特征筛选。</li>
+            </ul>
+          </div>
+          <button class="exp-toggle">
+            <span data-i18n="expand">展开详情</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+        </div>
+
+        <!-- Exp 5: Tianjian -->
+        <div class="exp-card fade-in" id="expCard5">
+          <div class="exp-header">
+            <h3 class="exp-title" data-i18n="exp_5_title">财务审计实习生</h3>
+            <p class="exp-company" data-i18n="exp_5_company">天健会计师事务所杭州总所</p>
+            <div class="exp-meta">
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span data-i18n="exp_5_date">2024 年 12 月 — 2025 年 1 月</span>
+              </span>
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                <span data-i18n="exp_5_role">财务审计实习生（11 总 3 部）</span>
+              </span>
+            </div>
+          </div>
+          <div class="exp-details">
+            <ul>
+              <li>跟随团队前往英特集团 4 个子公司进行监盘及盘点、拉取回单并对账。</li>
+              <li>协助完成年度审计报告，负责审计底稿的注释编辑、Excel 链接及校对。</li>
+              <li>自主完成审计底稿自动化（Python-Excel 代码编程）。</li>
+            </ul>
+          </div>
+          <button class="exp-toggle">
+            <span data-i18n="expand">展开详情</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+        </div>
+
+        <!-- Exp 6: Haitong -->
+        <div class="exp-card fade-in" id="expCard6">
+          <div class="exp-header">
+            <h3 class="exp-title" data-i18n="exp_6_title">融资业务部经理助理</h3>
+            <p class="exp-company" data-i18n="exp_6_company">海通证券股份有限公司（浙江分公司）</p>
+            <div class="exp-meta">
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span data-i18n="exp_6_date">2024 年 7 月 — 2024 年 8 月</span>
+              </span>
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                <span data-i18n="exp_6_role">融资业务部经理助理 · 投行部</span>
+              </span>
+            </div>
+          </div>
+          <div class="exp-details">
+            <ul>
+              <li>研读海通证券内部培训材料，熟悉券商行业整体及融资业务部门的业务开展模式。</li>
+              <li>从需求和供给两维度分析目标公司所在领域现状，查阅 WHO、卫健委等权威数据及 Nature 论文。</li>
+              <li>基于证监委科创版上市要求评估目标公司核心技术，为其制定融资计划。</li>
+              <li>使用 Wind、同花顺等平台拉取数据，使用 Canvas、PowerPoint、Adobe InDesign 排版优化 20 页投资推介书。</li>
+            </ul>
+          </div>
+          <button class="exp-toggle">
+            <span data-i18n="expand">展开详情</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+        </div>
+
+        <!-- Exp 7: BOC -->
+        <div class="exp-card fade-in" id="expCard7">
+          <div class="exp-header">
+            <h3 class="exp-title" data-i18n="exp_7_title">金融产品经理助理</h3>
+            <p class="exp-company" data-i18n="exp_7_company">中国银行（浙江省分行）</p>
+            <div class="exp-meta">
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span data-i18n="exp_7_date">2023 年 12 月 — 2024 年 1 月</span>
+              </span>
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                <span data-i18n="exp_7_role">金融产品经理助理 · 金融部</span>
+              </span>
+            </div>
+          </div>
+          <div class="exp-details">
+            <ul>
+              <li>协助完成中国交通投资集团有限公司 5 个相关项目，涵盖矿山、高速扩建、存量审核及追加贷款。</li>
+              <li>搜集目标公司年报、信用评级报告等信息，建立现金流模型，预测高速公路车流量及盈利情况。</li>
+            </ul>
+          </div>
+          <button class="exp-toggle">
+            <span data-i18n="expand">展开详情</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Competitions ====== -->
+  <section class="section competitions-section" data-section-id="competitions">
+    <div class="container">
+      <h2 class="section-title fade-in" data-i18n="competitions_title">比赛经历</h2>
+      <div class="comp-grid">
+
+        <!-- Comp 1 -->
+        <div class="comp-card fade-in" id="compCard1">
+          <h3 class="comp-name" data-i18n="comp_1_name">HKSI 案例比赛 2026（Fintech 主题）</h3>
+          <span class="comp-award gold" data-i18n="comp_1_award">半决赛晋级（Semi-finalist）</span>
+          <span class="comp-role" data-i18n="comp_1_role">StashAway 项目组</span>
+          <p class="comp-desc" data-i18n="comp_1_desc">提出 AI 驱动的"认知中断"反诈框架，设计多维行为风险评分模型与三层 AI 干预架构，完成商业化设计并向高管完成英文提案路演。</p>
+        </div>
+
+        <!-- Comp 2 -->
+        <div class="comp-card fade-in" id="compCard2">
+          <h3 class="comp-name" data-i18n="comp_2_name">美国大学生数学建模竞赛（MCM）2026</h3>
+          <span class="comp-award" data-i18n="comp_2_award">B 题：太空电梯月球殖民地物流系统</span>
+          <span class="comp-role" data-i18n="comp_2_role">团队编号：2604556</span>
+          <p class="comp-desc" data-i18n="comp_2_desc">构建"成本–时间–环境"多目标优化模型，求得最优混合策略（45% 火箭 + 55% 电梯），工期缩短 40%+，成本降低 20%+。全文 LaTeX 撰写 25 页。</p>
+        </div>
+
+        <!-- Comp 3 -->
+        <div class="comp-card fade-in" id="compCard3">
+          <h3 class="comp-name" data-i18n="comp_3_name">"云工开物" AI+运营新势力实训营</h3>
+          <span class="comp-award gold" data-i18n="comp_3_award">第一名</span>
+          <span class="comp-role" data-i18n="comp_3_role">组长</span>
+          <p class="comp-desc" data-i18n="comp_3_desc">设计覆盖"策略生成—效果评估—调整—再生成"的结构化提示词系统，载入 MCP 模块，实现多节点 AI 营销链路自动衔接与策略复盘闭环。</p>
+        </div>
+
+        <!-- Comp 4 -->
+        <div class="comp-card fade-in" id="compCard4">
+          <h3 class="comp-name" data-i18n="comp_4_name">第一届"良文杯"统计建模与 AI 预测挑战赛 2025</h3>
+          <span class="comp-award" data-i18n="comp_4_award">初赛 TOP 15</span>
+          <span class="comp-role" data-i18n="comp_4_role">组员 · 算法设计</span>
+          <p class="comp-desc" data-i18n="comp_4_desc">设计 Directional Penalty Loss 降低方向性误判，方向预测准确率提升 3.7%；构建双分支输出结构与可学习时间感知位置编码，极端行情 F1 提升 5.2%。</p>
+        </div>
+
+        <!-- Comp 5 -->
+        <div class="comp-card fade-in" id="compCard5">
+          <h3 class="comp-name" data-i18n="comp_5_name">欧莱雅 Brandstorm 商业创新挑战赛 2025</h3>
+          <span class="comp-award gold" data-i18n="comp_5_award">中国大陆赛区冠军 / 全球前五十</span>
+          <span class="comp-role" data-i18n="comp_5_role">组员 · 市场调研 & 营销策略负责人</span>
+          <p class="comp-desc" data-i18n="comp_5_desc">提出面向 30-50 岁男性的智能护发产品"DARKLION"，构建设备+药剂+App 生态系统，完成竞品分析、用户细分与全年营销策划。</p>
+        </div>
+
+        <!-- Comp 6 -->
+        <div class="comp-card fade-in" id="compCard6">
+          <h3 class="comp-name" data-i18n="comp_6_name">美国大学生数学建模竞赛（MCM）2025</h3>
+          <span class="comp-award" data-i18n="comp_6_award">Meritorious Award（一等奖）</span>
+          <span class="comp-role" data-i18n="comp_6_role">团队编号：2522826 · A 题</span>
+          <p class="comp-desc" data-i18n="comp_6_desc">开发"StairWear Analyzer"数学模型，基于 Archard 磨损理论分析历史建筑楼梯磨损特征，结合 GMM、小波分析，模型预测与历史记录一致性通过卡方检验。</p>
+        </div>
+
+        <!-- Comp 7 -->
+        <div class="comp-card fade-in" id="compCard7">
+          <h3 class="comp-name" data-i18n="comp_7_name">第二届 AI For Science 科技竞赛（大湾区）2024</h3>
+          <span class="comp-award" data-i18n="comp_7_award">二等奖 · 单题前十 · 总榜前一百</span>
+          <span class="comp-role" data-i18n="comp_7_role">建模 & 论文手</span>
+          <p class="comp-desc" data-i18n="comp_7_desc">使用 LightGBM 作为基础预测模型，整合 FinBERT 进行新闻情感分析，多轮集成训练与超参数优化提升预测精度。</p>
+        </div>
+
+        <!-- Comp 8 -->
+        <div class="comp-card fade-in" id="compCard8">
+          <h3 class="comp-name" data-i18n="comp_8_name">全国大学生数学建模竞赛 2024（广东赛区）</h3>
+          <span class="comp-award" data-i18n="comp_8_award">省级三等奖</span>
+          <span class="comp-role" data-i18n="comp_8_role">建模 & 编程手</span>
+          <p class="comp-desc" data-i18n="comp_8_desc">利用差分法、微元法和积分构建龙身运动模型，应用螺旋最小化搜索法优化路径，降低模型误差。</p>
+        </div>
+
+        <!-- Comp 9 -->
+        <div class="comp-card fade-in" id="compCard9">
+          <h3 class="comp-name" data-i18n="comp_9_name">深圳杯数学建模挑战赛 2024</h3>
+          <span class="comp-award" data-i18n="comp_9_award">入围决赛</span>
+          <span class="comp-role" data-i18n="comp_9_role">建模 & 编程手</span>
+          <p class="comp-desc" data-i18n="comp_9_desc">基于 LM 算法建立多残骸落点精确位置和时间模型，通过旋涡模型与聚类模型验证与优化。</p>
+        </div>
+
+        <!-- Comp 10 -->
+        <div class="comp-card fade-in" id="compCard10">
+          <h3 class="comp-name" data-i18n="comp_10_name">名企挑战赛（第八届 华南赛区）</h3>
+          <span class="comp-award" data-i18n="comp_10_award">深圳市赛区第三名</span>
+          <span class="comp-role" data-i18n="comp_10_role">队长</span>
+          <p class="comp-desc" data-i18n="comp_10_desc">选择现制茶饮行业分析消费降级背景下的商业运营模式，统筹各方信息、组织线上会议并合理分配任务。</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Research ====== -->
+  <section class="section research-section" data-section-id="research">
+    <div class="container">
+      <h2 class="section-title fade-in" data-i18n="research_title">科研经历</h2>
+
+      <div class="research-card fade-in" id="researchCard1">
+        <div class="exp-header">
+          <h3 class="exp-title" data-i18n="res_1_name">Factorsim（因子2组）</h3>
+          <div class="exp-meta" style="margin-top:8px;">
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span data-i18n="res_1_date">2024 年 10 月 — 至今</span>
+            </span>
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+              <span data-i18n="res_1_role">组员</span>
+            </span>
+          </div>
+        </div>
+        <div class="exp-details" style="max-height:none;">
+          <ul id="researchDetails">
+            <li>基于日频量价数据，针对 A 股全体股票，开发结合低波动率、收益率与小单成交特征的复合因子，IC 稳定在 0.025 以上。</li>
+            <li>设计 fillna、ifelse 等函数替代常规 numpy 方法，确保在无有效数据时安全退出并返回默认值，保证因子计算稳定性。</li>
+            <li>在多轮回测中通过因子分层和 IC 分析优化因子表现，确保 IC、分层 Alpha 等指标稳定。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Campus Activities ====== -->
+  <section class="section campus-section" data-section-id="campus">
+    <div class="container">
+      <h2 class="section-title fade-in" data-i18n="campus_title">校园经历</h2>
+      <div class="campus-list">
+
+        <div class="campus-item fade-in" id="campusItem1">
+          <div class="campus-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <div class="campus-info">
+            <h4 data-i18n="campus_1_name">金融工程学会（学术性社团）</h4>
+            <p class="campus-role" data-i18n="campus_1_role">副社长（2025.09-至今） / 学术部成员（2024.09-至今）</p>
+            <p class="campus-desc" data-i18n="campus_1_desc">协助组织"上证 ETF"宣讲活动；撰写"金融工程强相关实习面试题库建立"策划案；主要负责"因子投资"课程筹建和运营。</p>
+          </div>
+        </div>
+
+        <div class="campus-item fade-in" id="campusItem2">
+          <div class="campus-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/></svg>
+          </div>
+          <div class="campus-info">
+            <h4 data-i18n="campus_2_name">求索小组（数学·创业）</h4>
+            <p class="campus-role" data-i18n="campus_2_role">主要负责人（2023.09-至今）</p>
+            <p class="campus-desc" data-i18n="campus_2_desc">提出并实施小组初步构想，负责小组初期建立；参与论坛日常管理及新成员筛选工作。</p>
+          </div>
+        </div>
+
+        <div class="campus-item fade-in" id="campusItem3">
+          <div class="campus-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
+          <div class="campus-info">
+            <h4 data-i18n="campus_3_name">TEDxCUHKSZ</h4>
+            <p class="campus-role" data-i18n="campus_3_role">策划部副部长（2023.09-至今）</p>
+            <p class="campus-desc" data-i18n="campus_3_desc">协助管理层面试和筛选新成员；独立完成 OPENx 年度活动的策划和方案撰写。</p>
+          </div>
+        </div>
+
+        <div class="campus-item fade-in" id="campusItem4">
+          <div class="campus-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+          </div>
+          <div class="campus-info">
+            <h4 data-i18n="campus_4_name">聚乐部</h4>
+            <p class="campus-role" data-i18n="campus_4_role">财务 & 活动部负责人（2023.09-2024.09）</p>
+            <p class="campus-desc" data-i18n="campus_4_desc">组织和协调钢琴教师与学员间的对接及试课活动；负责日常课程管理、考勤记录及部门财务协调。</p>
+          </div>
+        </div>
+
+        <div class="campus-item fade-in" id="campusItem5">
+          <div class="campus-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          </div>
+          <div class="campus-info">
+            <h4 data-i18n="campus_5_name">推理协会</h4>
+            <p class="campus-role" data-i18n="campus_5_role">外联部成员（2023.09-2024.09）</p>
+            <p class="campus-desc" data-i18n="campus_5_desc">独立完成一次学院规模的活动策划案书写；与学生会和其他社团部门沟通协调活动细节。</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Skills ====== -->
+  <section class="section skills-section" data-section-id="skills">
+    <div class="container">
+      <h2 class="section-title fade-in" data-i18n="skills_title">技能与证书</h2>
+      <div class="skills-grid">
+
+        <div class="skills-block fade-in">
+          <h4 data-i18n="skills_programming_title">编程语言</h4>
+          <div class="skill-tags" id="skillsProg"></div>
+        </div>
+
+        <div class="skills-block fade-in">
+          <h4 data-i18n="skills_quant_title">量化技能</h4>
+          <div class="skill-tags" id="skillsQuant"></div>
+        </div>
+
+        <div class="skills-block full-width fade-in">
+          <h4 data-i18n="skills_tools_title">工具与平台</h4>
+          <div class="skill-tags" id="skillsTools"></div>
+        </div>
+
+        <div class="skills-block fade-in">
+          <h4 data-i18n="skills_language_title">语言能力</h4>
+          <div class="skill-tags" id="skillsLang"></div>
+        </div>
+
+        <div class="skills-block fade-in">
+          <h4 data-i18n="skills_cert_title">证书与奖牌</h4>
+          <div class="skill-tags" id="skillsCert"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Interests ====== -->
+  <section class="section interests-section">
+    <div class="container">
+      <h2 class="section-title fade-in" data-i18n="interests_title">兴趣爱好</h2>
+      <div class="interests-list">
+
+        <div class="interest-item fade-in">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          <span data-i18n="interest_1">Kaggle ML 竞赛</span>
+        </div>
+
+        <div class="interest-item fade-in">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+          <span data-i18n="interest_2">小提琴（业余 10 级）</span>
+        </div>
+
+        <div class="interest-item fade-in">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          <span data-i18n="interest_3">辩论写作（知乎 7w+ 浏览）</span>
+        </div>
+
+        <div class="interest-item fade-in">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h2M20 12h2M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+          <span data-i18n="interest_4">篮球</span>
+        </div>
+
+        <div class="interest-item fade-in">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+          <span data-i18n="interest_5">游泳</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Footer ====== -->
+  <footer class="footer">
+    <div class="container">
+      <p data-i18n="footer_text">© 2025 Kehan Shen. All Rights Reserved.</p>
+      <button class="back-to-top" id="backToTop" style="display:none;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+        <span data-i18n="back_to_top">回到顶部</span>
+      </button>
+    </div>
+  </footer>
+
+  <!-- ====== Scripts ====== -->
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
